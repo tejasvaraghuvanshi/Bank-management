@@ -1,0 +1,28 @@
+[
+  {
+    "name": "tejas",
+    "age": 22,
+    "contact": 1234567890,
+    "email": "cfxdhedx",
+    "pin": 1234,
+    "accountNo.": "1@F29^E",
+    "balance": 3000
+  },
+  {
+    "name": "tejasva",
+    "age": 20,
+    "contact": "4324345234",
+    "email": "twwfjgneig@gmail.com",
+    "pin": "a57264ff7d820b2f$16f55ec3608773cce5d480c7509f3186df23b08838418ecc0266c8fc8450fbd6",
+    "accountNo.": "AC12633253",
+    "balance": 5000,
+    "transactions": [
+      {
+        "time": "03 Dec 2026, 07:05 PM",
+        "type": "Deposit",
+        "amount": 5000,
+        "balance": 5000
+      }
+    ]
+  }
+]
